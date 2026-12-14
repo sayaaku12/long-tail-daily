@@ -1,0 +1,264 @@
+{
+  "generatedAt": "2026-12-11T14:34:09.502Z",
+  "pools": [
+    {
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "reserveUsd": 466583.4119,
+      "volume24h": 10547178.0308727,
+      "change24h": 969.382
+    },
+    {
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "reserveUsd": 84244.9412,
+      "volume24h": 2121542.05436893,
+      "change24h": -49.366
+    },
+    {
+      "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+      "symbol": "bob",
+      "reserveUsd": 23821.8023,
+      "volume24h": 2635102.25994394,
+      "change24h": 389.432
+    },
+    {
+      "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "symbol": "QEPE",
+      "reserveUsd": 47314.6374,
+      "volume24h": 1420679.59286946,
+      "change24h": -66.293
+    },
+    {
+      "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "symbol": "MOONCAT",
+      "reserveUsd": 63367.9477,
+      "volume24h": 4554968.21513159,
+      "change24h": 892.321
+    },
+    {
+      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "symbol": "BITPE",
+      "reserveUsd": 79095.7672,
+      "volume24h": 3011464.08993464,
+      "change24h": 386.973
+    },
+    {
+      "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "symbol": "Poppy",
+      "reserveUsd": 45662.6405,
+      "volume24h": 1088203.9146069,
+      "change24h": 136.84
+    },
+    {
+      "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+      "symbol": "ETCHY",
+      "reserveUsd": 212599.9137,
+      "volume24h": 1137407.8257233,
+      "change24h": 4.84
+    },
+    {
+      "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "symbol": "LDR",
+      "reserveUsd": 25345.83,
+      "volume24h": 214068.473769924,
+      "change24h": 62.321
+    },
+    {
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "symbol": "FUNNY",
+      "reserveUsd": 44951.5418,
+      "volume24h": 84882.9564081113,
+      "change24h": 17.238
+    },
+    {
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "reserveUsd": 464650.2047,
+      "volume24h": 721672.502811635,
+      "change24h": -22.039
+    },
+    {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "reserveUsd": 892793.0097,
+      "volume24h": 1403428.64953941,
+      "change24h": -21.035
+    },
+    {
+      "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+      "symbol": "PENGUIN",
+      "reserveUsd": 139730.237,
+      "volume24h": 301618.494351506,
+      "change24h": 146.374
+    },
+    {
+      "mint": "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW",
+      "symbol": "CoT",
+      "reserveUsd": 119735.1645,
+      "volume24h": 4594.8992554339,
+      "change24h": -3.286
+    },
+    {
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "reserveUsd": 459244.8016,
+      "volume24h": 315124.835358052,
+      "change24h": 4.247
+    },
+    {
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "symbol": "mihao",
+      "reserveUsd": 187073.7413,
+      "volume24h": 245588.22334224,
+      "change24h": -7.176
+    },
+    {
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "symbol": "CATE",
+      "reserveUsd": 1204696.5774,
+      "volume24h": 462418.708608076,
+      "change24h": -8.928
+    },
+    {
+      "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "symbol": "CASH",
+      "reserveUsd": 2672201.2371,
+      "volume24h": 3089687.80734462,
+      "change24h": 0.022
+    },
+    {
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "symbol": "SPCX",
+      "reserveUsd": 2398603.2829,
+      "volume24h": 4171702.95379984,
+      "change24h": 0.127
+    },
+    {
+      "mint": "7Nbq8mJDQS21UifLhpeH7rzWMMMtbV7JpMAFtctudWdb",
+      "symbol": "TENEO",
+      "reserveUsd": 0.2919,
+      "volume24h": 40540108.690881,
+      "change24h": 19.274
+    },
+    {
+      "mint": "J8xRfnZpVVsLz5YQr7ViWzLgACsXWsq49YgL34PEcDUY",
+      "symbol": "DAC",
+      "reserveUsd": 0.0172,
+      "volume24h": 30956823.1191665,
+      "change24h": 258.564
+    },
+    {
+      "mint": "HLMGGWukYMLapsJuwPPnJ2FfqD2XM9DYFgB2FxSm4C6U",
+      "symbol": "UOF",
+      "reserveUsd": 0.7898,
+      "volume24h": 24184446.7340304,
+      "change24h": 175385.433
+    },
+    {
+      "mint": "8PFLZ99B3L5L1SfE8PQ4ReZ6tfJMWMNpiVSGznuzB6rJ",
+      "symbol": "Punch",
+      "reserveUsd": 0.00227390795108166,
+      "volume24h": 22272259.5850532,
+      "change24h": 183.005
+    },
+    {
+      "mint": "DUSTYE5XciGs4w9b167SufQm6UKtKnxBtc4nbsYECAhc",
+      "symbol": "MOONCAT",
+      "reserveUsd": 0.0172,
+      "volume24h": 20814071.569789,
+      "change24h": 846.705
+    },
+    {
+      "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+      "symbol": "ANT",
+      "reserveUsd": 592304.9707,
+      "volume24h": 19617073.5861435,
+      "change24h": -2.037
+    },
+    {
+      "mint": "BerjJpQqYPxBeLi5y6i8izHkMqA4Ah3DysuMByLRSUx6",
+      "symbol": "AU79",
+      "reserveUsd": 0.0172,
+      "volume24h": 18263733.0915528,
+      "change24h": 98.204
+    },
+    {
+      "mint": "2SoL1xGBARb5JGHY2Vu5qhDosdQTgzc7f9xEAtRys6GV",
+      "symbol": "BITBUX",
+      "reserveUsd": 0.0057,
+      "volume24h": 17650074.3576214,
+      "change24h": 101.31
+    },
+    {
+      "mint": "ELw78NyWh6LsHF5G5qkRbP8wcpirwABC13WViQiwni5H",
+      "symbol": "MOONCAT",
+      "reserveUsd": 0.0057,
+      "volume24h": 16695289.3174141,
+      "change24h": 110.828
+    },
+    {
+      "mint": "okicjfkQNEHUzYGKzEkK8VKBePdtZH3R5EgbCyFntvp",
+      "symbol": "SCHRO",
+      "reserveUsd": 0.0057,
+      "volume24h": 16281911.6480946,
+      "change24h": 184.371
+    },
+    {
+      "mint": "58wqA2Mw6w85JousnZjXK195h2KWGrg8SYvjdCkYbwdw",
+      "symbol": "MCU",
+      "reserveUsd": 0.002816727324,
+      "volume24h": 15937089.5605087,
+      "change24h": 101.411
+    },
+    {
+      "mint": "CZkCS3eBLJQDFyHTQ4bZceF8GQkx16tTrA44x4amtkfU",
+      "symbol": "PUMPCHAN",
+      "reserveUsd": 132983.6722,
+      "volume24h": 15371381.5601793,
+      "change24h": 130.767
+    },
+    {
+      "mint": "4X3vxCiWHTLagh8DFbaUsWTRdr9SMGXV6Fwkg1KakdNL",
+      "symbol": "bob",
+      "reserveUsd": 0.0114,
+      "volume24h": 15056227.0323271,
+      "change24h": 70.401
+    },
+    {
+      "mint": "DAmZDjzGn3KPxmMZME323uscP45z5EDF7zmdxDdjFj5T",
+      "symbol": "CNT",
+      "reserveUsd": 0.001231306636,
+      "volume24h": 14598796.10623,
+      "change24h": -99.574
+    },
+    {
+      "mint": "CfoqpH3ntZCk8kteJnzW85UcqsjJRgmdLHPxJLNSwntM",
+      "symbol": "Punch",
+      "reserveUsd": 0.00228936519025617,
+      "volume24h": 14465128.7287938,
+      "change24h": 93.214
+    },
+    {
+      "mint": "ASRrEVtGAy4uiWb9UDZgSM6qHm55zAJBjHnaMAUygyAm",
+      "symbol": "GUNGUN",
+      "reserveUsd": 0.0057,
+      "volume24h": 14078930.1830399,
+      "change24h": 144.995
+    },
+    {
+      "mint": "EepSkaYpuzLqV6eT21GvqVqfZZGq6bPtghnuRXrsNhoB",
+      "symbol": "ZETA",
+      "reserveUsd": 0.0057,
+      "volume24h": 13812551.2459142,
+      "change24h": 104.84
+    },
+    {
+      "mint": "5BPAmv8KLQ3V4AAnB4utA9TCqqNkZKSdBcELV55xv4v6",
+      "symbol": "UOF",
+      "reserveUsd": 0.0057,
+      "volume24h": 13163174.539348,
+      "change24h": 83.098
+    }
+  ]
+}
